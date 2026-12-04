@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fresh Artisan Bakery | Ruhi's Cafe</title>
+<meta name="description" content="Ruhi's Cafe: slow-fermented breads, butter croissants and celebration cakes. Order on WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="index.html">Ruhi's<small>Cafe</small></a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  <nav><a href="index.html" class=on aria-current=page>Home</a><a href="menu.html">Menu</a><a href="about.html">Our Story</a><a href="gallery.html">Gallery</a><a href="contact.html">Order</a></nav>
+</header>
+<main>
+
+<section class="hero">
+  <div class="hero-text">
+    <p class="eyebrow">Artisan bakery</p>
+    <h1>The art of <em>slow</em> baking.</h1>
+    <p>Butter croissants, naturally leavened bread and cakes made for your finest moments.</p>
+    <div class="btns"><a class="btn" href="menu.html">Explore the menu</a><a class="btn ghost" href="contact.html">Order a cake</a></div>
+  </div>
+  <div class="hero-img"><img src="https://images.unsplash.com/photo-1702090888946-d330cd452f5e?auto=format&fit=crop&w=1300&q=80" alt="Croissant with honey"></div>
+</section>
+<div class="marquee" aria-hidden="true"><div><span>Croissants</span><span>Sourdough</span><span>Celebration Cakes</span><span>Macarons</span><span>Cinnamon Rolls</span><span>Croissants</span><span>Sourdough</span><span>Celebration Cakes</span><span>Macarons</span><span>Cinnamon Rolls</span></div></div>
+<section class="wrap">
+  <div class="head reveal"><p class="eyebrow">Signatures</p><h2>Loved from the first bite</h2></div>
+  <div class="grid three"><article class="card reveal" data-cat="pastry"><div class="ph"><img src="https://images.unsplash.com/photo-1702090888946-d330cd452f5e?auto=format&fit=crop&w=700&q=80" alt="Butter Croissant" loading="lazy"></div>
+<div class="row"><h3>Butter Croissant</h3><span>Rs 350</span></div><p>Layered by hand, crisp outside and honeycomb within.</p>
+<button class="add" data-name="Butter Croissant" data-price="350">Add to order</button></article><article class="card reveal" data-cat="cake"><div class="ph"><img src="https://images.unsplash.com/photo-1568051243857-068aa3ea934d?auto=format&fit=crop&w=700&q=80" alt="Raspberry Vanilla Cake" loading="lazy"></div>
+<div class="row"><h3>Raspberry Vanilla Cake</h3><span>Rs 3,800</span></div><p>Vanilla sponge, silky cream and fresh raspberries. 2 lb.</p>
+<button class="add" data-name="Raspberry Vanilla Cake" data-price="3800">Add to order</button></article><article class="card reveal" data-cat="sweet"><div class="ph"><img src="https://images.unsplash.com/photo-1572928899385-6dc3b05531ce?auto=format&fit=crop&w=700&q=80" alt="Macaron Box" loading="lazy"></div>
+<div class="row"><h3>Macaron Box</h3><span>Rs 1,800</span></div><p>Twelve delicate shells in assorted flavours.</p>
+<button class="add" data-name="Macaron Box" data-price="1800">Add to order</button></article></div>
+</section>
+<section class="split">
+  <div class="ph reveal"><img src="https://images.unsplash.com/photo-1579005007697-75b2fe2c88e7?auto=format&fit=crop&w=1100&q=80" alt="At the bakery counter" loading="lazy"></div>
+  <div class="reveal"><p class="eyebrow">Our craft</p><h2>Simple ingredients, patient hands.</h2>
+  <p>Flour, butter, water, salt and time. We keep the recipe honest and let each dough rest until it is ready.</p><a class="link" href="about.html">Read our story</a></div>
+</section>
+<section class="wrap stats reveal">
+  <div><b data-count="36">36</b><span>hour dough fermentation</span></div>
+  <div><b data-count="27">27</b><span>folded layers per croissant</span></div>
+  <div><b data-count="12">12</b><span>macarons in every box</span></div>
+</section>
+<section class="cta reveal"><h2>Celebrating something?</h2><p>Tell us the date, flavour and size. We will take care of the rest.</p><a class="btn" href="contact.html">Plan your cake</a></section>
+</main>
+<footer>
+  <div><p class="logo">Ruhi's<small>Cafe</small></p><p>Baked slowly, served warm.</p></div>
+  <div><h4>Explore</h4><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">Our Story</a><a href="gallery.html">Gallery</a><a href="contact.html">Order</a></div>
+  <div><h4>Contact</h4><a href="tel:+923023009724">+92 302 3009724</a><a href="https://wa.me/923023009724" target="_blank" rel="noopener">WhatsApp us</a></div>
+  <p class="copy">© <span id="year"></span> Ruhi's Cafe</p>
+</footer>
+<a class="wa" href="https://wa.me/923023009724" target="_blank" rel="noopener">WhatsApp</a>
+<script src="script.js"></script>
+</body>
+</html>

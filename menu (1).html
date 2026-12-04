@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Menu | Ruhi's Cafe</title>
+<meta name="description" content="Ruhi's Cafe: slow-fermented breads, butter croissants and celebration cakes. Order on WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="index.html">Ruhi's<small>Cafe</small></a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  <nav><a href="index.html">Home</a><a href="menu.html" class=on aria-current=page>Menu</a><a href="about.html">Our Story</a><a href="gallery.html">Gallery</a><a href="contact.html">Order</a></nav>
+</header>
+<main>
+
+<section class="wrap">
+  <div class="head"><p class="eyebrow">The menu</p><h1>Baked to order</h1><p>Add your favourites and send the order on WhatsApp.</p></div>
+  <div class="filters"><button data-filter="all" class=on>All</button><button data-filter="pastry">Pastry</button><button data-filter="bread">Bread</button><button data-filter="cake">Cakes</button><button data-filter="sweet">Sweets</button></div>
+  <div class="grid four"><article class="card reveal" data-cat="pastry"><div class="ph"><img src="https://images.unsplash.com/photo-1702090888946-d330cd452f5e?auto=format&fit=crop&w=700&q=80" alt="Butter Croissant" loading="lazy"></div>
+<div class="row"><h3>Butter Croissant</h3><span>Rs 350</span></div><p>Layered by hand, crisp outside and honeycomb within.</p>
+<button class="add" data-name="Butter Croissant" data-price="350">Add to order</button></article><article class="card reveal" data-cat="pastry"><div class="ph"><img src="https://images.unsplash.com/photo-1567891026259-c133718572a4?auto=format&fit=crop&w=700&q=80" alt="Almond Croissant" loading="lazy"></div>
+<div class="row"><h3>Almond Croissant</h3><span>Rs 490</span></div><p>Filled with almond cream and finished with toasted flakes.</p>
+<button class="add" data-name="Almond Croissant" data-price="490">Add to order</button></article><article class="card reveal" data-cat="pastry"><div class="ph"><img src="https://images.unsplash.com/photo-1742771737040-ec5f8fb9a9f0?auto=format&fit=crop&w=700&q=80" alt="Cinnamon Cloud Roll" loading="lazy"></div>
+<div class="row"><h3>Cinnamon Cloud Roll</h3><span>Rs 420</span></div><p>Soft brioche, warm cinnamon and a light glaze.</p>
+<button class="add" data-name="Cinnamon Cloud Roll" data-price="420">Add to order</button></article><article class="card reveal" data-cat="bread"><div class="ph"><img src="https://images.unsplash.com/photo-1591458736923-c06a260e3412?auto=format&fit=crop&w=700&q=80" alt="Country Sourdough" loading="lazy"></div>
+<div class="row"><h3>Country Sourdough</h3><span>Rs 850</span></div><p>Naturally leavened with a deep golden crust.</p>
+<button class="add" data-name="Country Sourdough" data-price="850">Add to order</button></article><article class="card reveal" data-cat="bread"><div class="ph"><img src="https://images.unsplash.com/photo-1707915317302-9565553eea02?auto=format&fit=crop&w=700&q=80" alt="Rustic Boule" loading="lazy"></div>
+<div class="row"><h3>Rustic Boule</h3><span>Rs 780</span></div><p>Open crumb and gentle tang, baked each morning.</p>
+<button class="add" data-name="Rustic Boule" data-price="780">Add to order</button></article><article class="card reveal" data-cat="cake"><div class="ph"><img src="https://images.unsplash.com/photo-1568051243857-068aa3ea934d?auto=format&fit=crop&w=700&q=80" alt="Raspberry Vanilla Cake" loading="lazy"></div>
+<div class="row"><h3>Raspberry Vanilla Cake</h3><span>Rs 3,800</span></div><p>Vanilla sponge, silky cream and fresh raspberries. 2 lb.</p>
+<button class="add" data-name="Raspberry Vanilla Cake" data-price="3800">Add to order</button></article><article class="card reveal" data-cat="cake"><div class="ph"><img src="https://images.unsplash.com/photo-1557925923-33b27f891f88?auto=format&fit=crop&w=700&q=80" alt="Berry Naked Cake" loading="lazy"></div>
+<div class="row"><h3>Berry Naked Cake</h3><span>Rs 3,500</span></div><p>Light frosting, tall layers and red berries. 2 lb.</p>
+<button class="add" data-name="Berry Naked Cake" data-price="3500">Add to order</button></article><article class="card reveal" data-cat="sweet"><div class="ph"><img src="https://images.unsplash.com/photo-1572928899385-6dc3b05531ce?auto=format&fit=crop&w=700&q=80" alt="Macaron Box" loading="lazy"></div>
+<div class="row"><h3>Macaron Box</h3><span>Rs 1,800</span></div><p>Twelve delicate shells in assorted flavours.</p>
+<button class="add" data-name="Macaron Box" data-price="1800">Add to order</button></article></div>
+</section>
+</main>
+<footer>
+  <div><p class="logo">Ruhi's<small>Cafe</small></p><p>Baked slowly, served warm.</p></div>
+  <div><h4>Explore</h4><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">Our Story</a><a href="gallery.html">Gallery</a><a href="contact.html">Order</a></div>
+  <div><h4>Contact</h4><a href="tel:+923023009724">+92 302 3009724</a><a href="https://wa.me/923023009724" target="_blank" rel="noopener">WhatsApp us</a></div>
+  <p class="copy">© <span id="year"></span> Ruhi's Cafe</p>
+</footer>
+<a class="wa" href="https://wa.me/923023009724" target="_blank" rel="noopener">WhatsApp</a>
+<script src="script.js"></script>
+</body>
+</html>
